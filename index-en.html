@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASPRA - Master Your Climate | HVAC Brussels & Wallonia</title>
+    <meta name="description"
+        content="Precision HVAC expertise. Heating, Ventilation, and Air Conditioning for demanding environments. Brussels & Wallonia.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="aspra-logo.png" alt="ASPRA">
+        </div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <a href="#accueil" aria-label="Home">
+                <img src="aspra-logo.png" alt="ASPRA Logo" class="logo-img">
+            </a>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="#accueil" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#apropos" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="lang-selector">
+            <a href="index.html" class="lang-link">FR</a>
+            <span class="lang-sep">|</span>
+            <a href="index-nl.html" class="lang-link">NL</a>
+            <span class="lang-sep">|</span>
+            <a href="index-en.html" class="lang-link active">EN</a>
+        </div>
+
+        <a href="#contact" class="btn-header">Free quote</a>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" aria-label="Open menu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <nav class="mobile-nav">
+            <ul class="mobile-nav-list">
+                <li><a href="#accueil" class="mobile-nav-link">Home</a></li>
+                <li><a href="#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="#apropos" class="mobile-nav-link">About</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="lang-selector-mobile">
+            <a href="index.html" class="lang-link">FR</a>
+            <a href="index-nl.html" class="lang-link">NL</a>
+            <a href="index-en.html" class="lang-link active">EN</a>
+        </div>
+
+        <a href="#contact" class="btn-mobile">Free quote</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Section 1: Hero -->
+        <section id="accueil" class="hero-slider">
+
+            <div class="slide slide-heat active">
+                <div class="slide-bg"></div>
+                <div class="slide-content">
+                    <div class="slide-tag">Thermal Expertise</div>
+                    <h1 class="slide-title">INDUSTRIAL <br><span class="outline">HEATING</span></h1>
+                    <ul class="slide-bullets">
+                        <li><i class="fas fa-check"></i> High-efficiency heat pumps</li>
+                        <li><i class="fas fa-check"></i> Centralized thermal management</li>
+                        <li><i class="fas fa-check"></i> Predictive maintenance</li>
+                    </ul>
+                    <a href="#contact" class="btn-slide btn-red">Heating Quote <i class="fas fa-fire"></i></a>
+                </div>
+            </div>
+
+            <div class="slide slide-vent">
+                <div class="slide-bg"></div>
+                <div class="slide-content">
+                    <div class="slide-tag">Air Quality</div>
+                    <h1 class="slide-title">HEAT RECOVERY <br><span class="outline">VENTILATION</span></h1>
+                    <ul class="slide-bullets">
+                        <li><i class="fas fa-check"></i> HEPA H13 air purification</li>
+                        <li><i class="fas fa-check"></i> Humidity control</li>
+                        <li><i class="fas fa-check"></i> Silent air renewal</li>
+                    </ul>
+                    <a href="#contact" class="btn-slide btn-green">Ventilation Study <i class="fas fa-wind"></i></a>
+                </div>
+            </div>
+
+            <div class="slide slide-ac">
+                <div class="slide-bg"></div>
+                <div class="slide-content">
+                    <div class="slide-tag">Cooling & Comfort</div>
+                    <h1 class="slide-title">AIR <br><span class="outline">CONDITIONING</span></h1>
+                    <ul class="slide-bullets">
+                        <li><i class="fas fa-check"></i> VRV / VRF systems</li>
+                        <li><i class="fas fa-check"></i> Commercial & industrial cooling</li>
+                        <li><i class="fas fa-check"></i> Invisible integration</li>
+                    </ul>
+                    <a href="#contact" class="btn-slide btn-blue">AC Project <i class="fas fa-snowflake"></i></a>
+                </div>
+            </div>
+
+            <div class="slider-dots">
+                <div class="slider-dot active"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+            </div>
+        </section>
+
+        <!-- Section 2: Stats -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item" data-count="30">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stat-number">
+                            <span class="counter">0</span><span class="suffix">+</span>
+                        </div>
+                        <div class="stat-line"></div>
+                        <p class="stat-label">Years of experience</p>
+                    </div>
+
+                    <div class="stat-item" data-count="500">
+                        <div class="stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="stat-number">
+                            <span class="counter">0</span><span class="suffix">+</span>
+                        </div>
+                        <div class="stat-line"></div>
+                        <p class="stat-label">Completed projects</p>
+                    </div>
+
+                    <div class="stat-item" data-count="98">
+                        <div class="stat-icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <div class="stat-number">
+                            <span class="counter">0</span><span class="suffix">%</span>
+                        </div>
+                        <div class="stat-line"></div>
+                        <p class="stat-label">Satisfied clients</p>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Services -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Technical</span>
+                        <span class="title-highlight">Expertise.</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        "We don't just install devices, we design climate ecosystems. From thermal studies to
+                        psychrometric adjustments, every installation aims for the perfect balance between silence,
+                        design, and energy performance (COP)."
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card card-heat">
+                        <div class="card-glow"></div>
+                        <span class="card-number">01</span>
+                        <div class="card-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3 class="card-title">
+                            <span class="title-slash">/</span> Heating
+                        </h3>
+                        <p class="card-description">
+                            High-performance installation. Heat pumps and advanced thermal systems for optimal energy
+                            management.
+                        </p>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i> Heat pumps</li>
+                            <li><i class="fas fa-check"></i> Condensing boilers</li>
+                            <li><i class="fas fa-check"></i> Underfloor heating</li>
+                        </ul>
+                        <a href="#contact" class="card-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="service-card card-vent">
+                        <div class="card-glow"></div>
+                        <span class="card-number">02</span>
+                        <div class="card-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h3 class="card-title">
+                            <span class="title-slash">/</span> Ventilation
+                        </h3>
+                        <p class="card-description">
+                            Pure air quality. Industrial and residential heat recovery ventilation systems for a healthy
+                            and controlled environment.
+                        </p>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i> Heat recovery ventilation</li>
+                            <li><i class="fas fa-check"></i> Air purifiers</li>
+                            <li><i class="fas fa-check"></i> Smoke extraction</li>
+                        </ul>
+                        <a href="#contact" class="card-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="service-card card-ac">
+                        <div class="card-glow"></div>
+                        <span class="card-number">03</span>
+                        <div class="card-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h3 class="card-title">
+                            <span class="title-slash">/</span> Air Conditioning
+                        </h3>
+                        <p class="card-description">
+                            Precision cooling. VRV, split, and invisible ducted solutions for absolute comfort without
+                            noise pollution.
+                        </p>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i> VRV/VRF systems</li>
+                            <li><i class="fas fa-check"></i> Split AC</li>
+                            <li><i class="fas fa-check"></i> Ducted systems</li>
+                        </ul>
+                        <a href="#contact" class="card-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Pourquoi Nous -->
+        <section id="apropos" class="why-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Why</span>
+                        <span class="title-highlight">Choose ASPRA?</span>
+                    </h2>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="why-title">Certified Expertise</h3>
+                        <p class="why-description">
+                            Qualified and certified technicians with continuous training in the latest HVAC
+                            technologies.
+                        </p>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3 class="why-title">Tailored Solutions</h3>
+                        <p class="why-description">
+                            Every project is unique. We design solutions tailored to your specific needs.
+                        </p>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="why-title">Sustainable Energy</h3>
+                        <p class="why-description">
+                            Energy optimization to reduce your carbon footprint and your bills.
+                        </p>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="why-title">Fast Service</h3>
+                        <p class="why-description">
+                            Quick and efficient intervention. 24/7 availability for emergencies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Processus -->
+        <section id="processus" class="process-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Our</span>
+                        <span class="title-highlight">Process</span>
+                    </h2>
+                </div>
+
+                <div class="process-timeline">
+                    <div class="timeline-line"></div>
+
+                    <div class="process-step step-1">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Consultation</h3>
+                            <p class="step-description">Analysis of your needs and on-site technical study.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step step-2">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Design</h3>
+                            <p class="step-description">Elaboration of the optimal solution with detailed plans.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step step-3">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Installation</h3>
+                            <p class="step-description">Implementation by our certified technicians.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step step-4">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Maintenance</h3>
+                            <p class="step-description">Monitoring and maintenance to guarantee performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="realisations" class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Our</span>
+                        <span class="title-highlight">Projects</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Discover the quality and precision of our installations.
+                    </p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Industrial Boiler Room</h3>
+                            <p>Industrial Boiler Room</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Commercial Air Conditioning</h3>
+                            <p>Integrated VRV System</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Heat Recovery Ventilation</h3>
+                            <p>Visible Galvanized Network</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Témoignages -->
+        <section id="temoignages" class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">They</span>
+                        <span class="title-highlight">Trust Us</span>
+                    </h2>
+                </div>
+
+                <div class="testimonials-carousel">
+                    <div class="testimonials-track">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-card">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "ASPRA transformed our air conditioning system. Impeccable professionalism and
+                                    results beyond our expectations."
+                                </p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar">
+                                        <span>JD</span>
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Jean Dupont</h4>
+                                        <p class="author-company">TechCorp Belgium</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "Fast and efficient heating installation. The team is competent and attentive. I
+                                    highly recommend."
+                                </p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar">
+                                        <span>MM</span>
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Marie Martin</h4>
+                                        <p class="author-company">Residence Les Jardins</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "High quality industrial ventilation service. Compliance with deadlines and
+                                    standards."
+                                </p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar">
+                                        <span>PL</span>
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Pierre Lambert</h4>
+                                        <p class="author-company">InduManufacturing</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="testimonials-nav">
+                        <button class="nav-btn prev-btn" aria-label="Remonter en haut">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="testimonials-dots">
+                            <button class="dot active" data-slide="0"></button>
+                            <button class="dot" data-slide="1"></button>
+                            <button class="dot" data-slide="2"></button>
+                        </div>
+                        <button class="nav-btn next-btn" aria-label="Remonter en haut">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Contact -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 class="section-title">
+                            <span class="title-line">Contact</span>
+                            <span class="title-highlight">Us</span>
+                        </h2>
+                        <p class="contact-subtitle">
+                            Ready to master your climate? Let's discuss your project.
+                        </p>
+
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Email</span>
+                                    <a href="mailto:info@aspra.be" class="info-value">info@aspra.be</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Phone</span>
+                                    <a href="tel:+3221234567" class="info-value">+32 492 16 92 78</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Service Area</span>
+                                    <span class="info-value">All of Belgium</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contactForm" action="https://formspree.io/f/VOTRE_ID_FORMSPREE"
+                            method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="Your name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+32 ...">
+                                </div>
+                                <div class="form-group">
+                                    <label for="service">Service</label>
+                                    <select id="service" name="service">
+                                        <option value="">Select a service</option>
+                                        <option value="chauffage">Heating</option>
+                                        <option value="ventilation">Ventilation</option>
+                                        <option value="climatisation">Air Conditioning</option>
+                                        <option value="autre">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required
+                                    placeholder="Describe your project..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit">
+                                <span>Send my request</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Message sent!</h3>
+                            <p>We will reply as soon as possible.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="aspra-logo.png" alt="ASPRA" class="footer-logo">
+                    <p class="footer-tagline">Heating - Ventilation - Air Conditioning</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="mentions-legales.html" class="footer-link">Legal Notice</a>
+                    <a href="politique-confidentialite.html" class="footer-link">Privacy Policy</a>
+                </div>
+
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 ASPRA SPRL. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Remonter en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

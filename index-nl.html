@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASPRA - Beheers uw Klimaat | HVAC Brussel & Wallonië</title>
+    <meta name="description"
+        content="Precisie HVAC expertise. Verwarming, Ventilatie en Airconditioning voor veeleisende omgevingen. Brussel & Wallonië.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="aspra-logo.png" alt="ASPRA">
+        </div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <a href="#accueil" aria-label="Home">
+                <img src="aspra-logo.png" alt="ASPRA Logo" class="logo-img">
+            </a>
+        </div>
+
+        <nav class="main-nav" aria-label="Hoofdnavigatie">
+            <ul class="nav-list">
+                <li><a href="#accueil" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Diensten</a></li>
+                <li><a href="#apropos" class="nav-link">Over ons</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="lang-selector">
+            <a href="index.html" class="lang-link">FR</a>
+            <span class="lang-sep">|</span>
+            <a href="index-nl.html" class="lang-link active">NL</a>
+            <span class="lang-sep">|</span>
+            <a href="index-en.html" class="lang-link">EN</a>
+        </div>
+
+        <a href="#contact" class="btn-header">Gratis offerte</a>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" aria-label="Ouvrir le menu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <nav class="mobile-nav">
+            <ul class="mobile-nav-list">
+                <li><a href="#accueil" class="mobile-nav-link">Home</a></li>
+                <li><a href="#services" class="mobile-nav-link">Diensten</a></li>
+                <li><a href="#apropos" class="mobile-nav-link">Over ons</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="lang-selector-mobile">
+            <a href="index.html" class="lang-link">FR</a>
+            <a href="index-nl.html" class="lang-link active">NL</a>
+            <a href="index-en.html" class="lang-link">EN</a>
+        </div>
+
+        <a href="#contact" class="btn-mobile">Gratis offerte</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Section 1: Hero -->
+        <section id="accueil" class="hero-slider">
+
+            <div class="slide slide-heat active">
+                <div class="slide-bg"></div>
+                <div class="slide-content">
+                    <div class="slide-tag">Thermische Expertise</div>
+                    <h1 class="slide-title">INDUSTRIËLE <br><span class="outline">VERWARMING</span></h1>
+                    <ul class="slide-bullets">
+                        <li><i class="fas fa-check"></i> Hoogrendementswarmtepompen</li>
+                        <li><i class="fas fa-check"></i> Gecentraliseerd warmbeheer</li>
+                        <li><i class="fas fa-check"></i> Voorspellend onderhoud</li>
+                    </ul>
+                    <a href="#contact" class="btn-slide btn-red">Offerte Verwarming <i class="fas fa-fire"></i></a>
+                </div>
+            </div>
+
+            <div class="slide slide-vent">
+                <div class="slide-bg"></div>
+                <div class="slide-content">
+                    <div class="slide-tag">Luchtkwaliteit</div>
+                    <h1 class="slide-title">BALANSVENTILATIE <br><span class="outline">HEAT RECOVERY</span></h1>
+                    <ul class="slide-bullets">
+                        <li><i class="fas fa-check"></i> HEPA H13 luchtzuivering</li>
+                        <li><i class="fas fa-check"></i> Vochtigheidsregeling</li>
+                        <li><i class="fas fa-check"></i> Geruisloze luchtverversing</li>
+                    </ul>
+                    <a href="#contact" class="btn-slide btn-green">Studie Ventilatie <i class="fas fa-wind"></i></a>
+                </div>
+            </div>
+
+            <div class="slide slide-ac">
+                <div class="slide-bg"></div>
+                <div class="slide-content">
+                    <div class="slide-tag">Koeling & Comfort</div>
+                    <h1 class="slide-title">AIRCONDITIONING <br><span class="outline">COILING</span></h1>
+                    <ul class="slide-bullets">
+                        <li><i class="fas fa-check"></i> VRV / VRF-systemen</li>
+                        <li><i class="fas fa-check"></i> Commerciële & industriële koeling</li>
+                        <li><i class="fas fa-check"></i> Onzichtbare integratie</li>
+                    </ul>
+                    <a href="#contact" class="btn-slide btn-blue">Project Airconditioning <i
+                            class="fas fa-snowflake"></i></a>
+                </div>
+            </div>
+
+            <div class="slider-dots">
+                <div class="slider-dot active"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+            </div>
+        </section>
+
+        <!-- Section 2: Stats -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item" data-count="30">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stat-number">
+                            <span class="counter">0</span><span class="suffix">+</span>
+                        </div>
+                        <div class="stat-line"></div>
+                        <p class="stat-label">Jaren ervaring</p>
+                    </div>
+
+                    <div class="stat-item" data-count="500">
+                        <div class="stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="stat-number">
+                            <span class="counter">0</span><span class="suffix">+</span>
+                        </div>
+                        <div class="stat-line"></div>
+                        <p class="stat-label">Gerealiseerde projecten</p>
+                    </div>
+
+                    <div class="stat-item" data-count="98">
+                        <div class="stat-icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <div class="stat-number">
+                            <span class="counter">0</span><span class="suffix">%</span>
+                        </div>
+                        <div class="stat-line"></div>
+                        <p class="stat-label">Tevreden klanten</p>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Services -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Technische</span>
+                        <span class="title-highlight">Expertise.</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        "We installeren niet zomaar apparaten, we ontwerpen klimaatecosystemen. Van thermische studie
+                        tot psychrometrische afstellingen: elke installatie streeft naar het perfecte evenwicht tussen
+                        stilte, design en energieprestatie (COP)."
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card card-heat">
+                        <div class="card-glow"></div>
+                        <span class="card-number">01</span>
+                        <div class="card-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3 class="card-title">
+                            <span class="title-slash">/</span> Verwarming
+                        </h3>
+                        <p class="card-description">
+                            Hoogwaardige installatie. Warmtepompen en geavanceerde thermische systemen voor optimaal
+                            energiebeheer.
+                        </p>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i> Warmtepompen</li>
+                            <li><i class="fas fa-check"></i> Condensatieketels</li>
+                            <li><i class="fas fa-check"></i> Vloerverwarming</li>
+                        </ul>
+                        <a href="#contact" class="card-link">
+                            Meer weten <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="service-card card-vent">
+                        <div class="card-glow"></div>
+                        <span class="card-number">02</span>
+                        <div class="card-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h3 class="card-title">
+                            <span class="title-slash">/</span> Ventilatie
+                        </h3>
+                        <p class="card-description">
+                            Zuivere luchtkwaliteit. Industriële en residentiële balansventilatiesystemen voor een
+                            gezonde en gecontroleerde omgeving.
+                        </p>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i> Balansventilatie</li>
+                            <li><i class="fas fa-check"></i> Luchtreinigers</li>
+                            <li><i class="fas fa-check"></i> Rookafvoer</li>
+                        </ul>
+                        <a href="#contact" class="card-link">
+                            Meer weten <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="service-card card-ac">
+                        <div class="card-glow"></div>
+                        <span class="card-number">03</span>
+                        <div class="card-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h3 class="card-title">
+                            <span class="title-slash">/</span> Airconditioning
+                        </h3>
+                        <p class="card-description">
+                            Precisiekoeling. VRV-, split- en onzichtbare kanaaloplossingen voor absoluut comfort zonder
+                            geluidsoverlast.
+                        </p>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i> VRV/VRF-systemen</li>
+                            <li><i class="fas fa-check"></i> Split airco</li>
+                            <li><i class="fas fa-check"></i> Kanaalmodellen</li>
+                        </ul>
+                        <a href="#contact" class="card-link">
+                            Meer weten <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Pourquoi Nous -->
+        <section id="apropos" class="why-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Waarom</span>
+                        <span class="title-highlight">Kiezen voor ASPRA?</span>
+                    </h2>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="why-title">Gecertificeerde Expertise</h3>
+                        <p class="why-description">
+                            Gekwalificeerde en gecertificeerde technici met voortdurende bijscholing in de nieuwste
+                            HVAC-technologieën.
+                        </p>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3 class="why-title">Oplossingen op Maat</h3>
+                        <p class="why-description">
+                            Elk project is uniek. Wij ontwerpen oplossingen afgestemd op uw specifieke behoeften.
+                        </p>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="why-title">Duurzame Energie</h3>
+                        <p class="why-description">
+                            Energie-optimalisatie om uw ecologische voetafdruk en uw facturen te verlagen.
+                        </p>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="why-title">Snelle Service</h3>
+                        <p class="why-description">
+                            Snelle en efficiënte interventie. 24/7 beschikbaarheid voor noodgevallen.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Processus -->
+        <section id="processus" class="process-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Ons</span>
+                        <span class="title-highlight">Proces</span>
+                    </h2>
+                </div>
+
+                <div class="process-timeline">
+                    <div class="timeline-line"></div>
+
+                    <div class="process-step step-1">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Consultatie</h3>
+                            <p class="step-description">Analyse van uw behoeften en technische studie ter plaatse.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step step-2">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Ontwerp</h3>
+                            <p class="step-description">Uitwerking van de optimale oplossing met gedetailleerde plannen.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="process-step step-3">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Installatie</h3>
+                            <p class="step-description">Uitvoering door onze gecertificeerde technici.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step step-4">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Onderhoud</h3>
+                            <p class="step-description">Opvolging en onderhoud om de prestaties te garanderen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="realisations" class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Onze</span>
+                        <span class="title-highlight">Realisaties</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Ontdek de kwaliteit en precisie van onze installaties.
+                    </p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Industriële Stookruimte</h3>
+                            <p>Installatie Hoogvermogen Warmtepomp</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Tertiaire Airconditioning</h3>
+                            <p>Geïntegreerd VRV Systeem</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Balansventilatie</h3>
+                            <p>Zichtbaar Galva Netwerk</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Témoignages -->
+        <section id="temoignages" class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-line">Ze Vertrouwen</span>
+                        <span class="title-highlight">Op Ons</span>
+                    </h2>
+                </div>
+
+                <div class="testimonials-carousel">
+                    <div class="testimonials-track">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-card">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "ASPRA heeft ons airconditioningsysteem getransformeerd. Onberispelijk
+                                    professionalisme en resultaten boven onze verwachtingen."
+                                </p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar">
+                                        <span>JD</span>
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Jean Dupont</h4>
+                                        <p class="author-company">TechCorp Belgium</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "Snelle en efficiënte verwarmingsinstallatie. Het team is bekwaam et luistert. Ik
+                                    raad ze ten zeerste aan."
+                                </p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar">
+                                        <span>MM</span>
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Marie Martin</h4>
+                                        <p class="author-company">Residentie Les Jardins</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "Hoogwaardige industriële ventilatieservice. Naleving van termijnen en normen."
+                                </p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar">
+                                        <span>PL</span>
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Pierre Lambert</h4>
+                                        <p class="author-company">InduManufacturing</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="testimonials-nav">
+                        <button class="nav-btn prev-btn" aria-label="Vorige getuigenis">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="testimonials-dots">
+                            <button class="dot active" data-slide="0"></button>
+                            <button class="dot" data-slide="1"></button>
+                            <button class="dot" data-slide="2"></button>
+                        </div>
+                        <button class="nav-btn next-btn" aria-label="Volgende getuigenis">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Contact -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 class="section-title">
+                            <span class="title-line">Neem</span>
+                            <span class="title-highlight">Contact Op</span>
+                        </h2>
+                        <p class="contact-subtitle">
+                            Klaar om uw klimaat te beheersen? Laten we uw project bespreken.
+                        </p>
+
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">E-mail</span>
+                                    <a href="mailto:info@aspra.be" class="info-value">info@aspra.be</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Telefoon</span>
+                                    <a href="tel:+3221234567" class="info-value">+32 492 16 92 78</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Werkgebied</span>
+                                    <span class="info-value">Heel België</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contactForm" action="https://formspree.io/f/VOTRE_ID_FORMSPREE"
+                            method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Naam</label>
+                                    <input type="text" id="name" name="name" required placeholder="Uw naam">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">E-mail</label>
+                                    <input type="email" id="email" name="email" required placeholder="uw@email.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Telefoon</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+32 ...">
+                                </div>
+                                <div class="form-group">
+                                    <label for="service">Dienst</label>
+                                    <select id="service" name="service">
+                                        <option value="">Selecteer een dienst</option>
+                                        <option value="chauffage">Verwarming</option>
+                                        <option value="ventilation">Ventilatie</option>
+                                        <option value="climatisation">Airconditioning</option>
+                                        <option value="autre">Anders</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Bericht</label>
+                                <textarea id="message" name="message" rows="5" required
+                                    placeholder="Beschrijf uw project..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit">
+                                <span>Mijn aanvraag verzenden</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Bericht verzonden!</h3>
+                            <p>Wij zullen u zo snel mogelijk antwoorden.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="aspra-logo.png" alt="ASPRA" class="footer-logo">
+                    <p class="footer-tagline">Verwarming - Ventilatie - Airconditioning</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="mentions-legales.html" class="footer-link">Juridische vermeldingen</a>
+                    <a href="politique-confidentialite.html" class="footer-link">Privacybeleid</a>
+                </div>
+
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 ASPRA SPRL. Alle rechten voorbehouden.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Remonter en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
